@@ -1,6 +1,6 @@
 
 <strong>Installation Tutorial for Dependencies on Windows 8:</strong><br/>
-[[TDM GCC Mingw64 Installation Tutorial|Win8: GLEW \| SDL \| TDM GCC Mingw64 Installation)]]
+[[TDM GCC Mingw64 Installation]]
 
 <hr>
 <strong>Design:</strong><br>
