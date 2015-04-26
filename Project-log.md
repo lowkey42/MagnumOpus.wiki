@@ -7,6 +7,7 @@
 
 ## Sebastian
 > Diese Woche habe ich den Tilemap-Renderer leicht überarbeitet und angefangen Layering zu implementieren.
-> Des Weiteren begann ich zum Anfang der Woche mit dem Sprite-Renderer. Aktuell gibt es eine gute Grundstruktur, über die das Sprite-System realisiert wird. 
+> Alle bisher von mir entwickelten Systeme (Camera, Tilemap-Renderer) habe ich in das Projekt integriert.
+> Des Weiteren begann ich zum Anfang der Woche mit dem Sprite-Renderer. Aktuell gibt es eine gute Grundstruktur, über die das Sprite-System realisiert werden soll. 
 >
 >In den kommenden Wochen werde Ich mich darauf konzentrieren, den Sprite-Renderer fertig zu schreiben, sodass u. a. auch animierte Sprites möglich werden.
