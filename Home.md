@@ -8,6 +8,7 @@
 
 <hr>
 [[Project log]]
+
 <strong>Styleguide:</strong><br>
 [[Styleguide / Code Conventions|Styleguide]]
 
