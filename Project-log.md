@@ -6,5 +6,6 @@
 > Die nächste größere Aufgabe für den ersten Milestone wird jetzt noch das Kampfsystem und vor allem der  Glue-Code fürs Gameplay.
 
 ## Sebastian
-> Diese Woche habe ich den Tilemap-Renderer leicht überarbeitet, angefangen Layering zu implementieren.
-> Des Weiteren begann ich zum Anfang der Woche mit dem Sprite-Renderer. Aktuell gibt es eine gute Grundstruktur, über die das Sprite-System realisiert wird. In den kommenden Wochen werde Ich mich darauf konzentrieren, den Sprite-Renderer fertig zu schreiben, sodass u. a. auch animierte Sprites möglich werden.
+> Diese Woche habe ich den Tilemap-Renderer leicht überarbeitet und angefangen Layering zu implementieren.
+> Des Weiteren begann ich zum Anfang der Woche mit dem Sprite-Renderer. Aktuell gibt es eine gute Grundstruktur, über die das Sprite-System realisiert wird. 
+>In den kommenden Wochen werde Ich mich darauf konzentrieren, den Sprite-Renderer fertig zu schreiben, sodass u. a. auch animierte Sprites möglich werden.
