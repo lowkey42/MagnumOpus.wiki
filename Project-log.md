@@ -21,4 +21,14 @@
 > Als nächstes stehen jetzt die letzten Handgriffe am Kampfsystem und eine provisorische UI an, damit man auch endlich was sieht von den berechneten Werten.
 
 ## Sebastian
-> 
+> Leider habe ich diese Woche nicht so viel Zeit für das Projekt erübrigen können wie zuerst geplant. Daher habe
+> ich es diese Woche lediglich geschafft den Sprite-Renderer in die Richtung hin zu optimieren, dass zu rendernde
+> Vertices nach Textur sortiert werden, sodass beim finalen Draw die Texturen lediglich jeweils einmal gebindet
+> werden müssen.
+>
+> Dies hat den Vorteil, dass z.B. mehrere Entities gleichen Typs nicht dazu führen, dass der Sprite-Renderer
+> die selbe Textur öfters binden muss. Außerdem wurde die Rotation aus dem Transformsystem übernommen.
+>
+> Für die nächste Woche ist geplant, dass der Sprite-Renderer dahingehend optimiert wird, dass Texturgrößen
+> direkt für die finale Größe auf dem Display interpretiert werden. Außerdem habe ich vor mit dem Animations-
+> System zu beginnen
