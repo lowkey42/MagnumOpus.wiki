@@ -32,3 +32,12 @@
 > Für die nächste Woche ist geplant, dass der Sprite-Renderer dahingehend optimiert wird, dass Texturgrößen
 > direkt für die finale Größe auf dem Display interpretiert werden. Außerdem habe ich vor mit dem Animations-
 > System zu beginnen
+
+
+# 3. Woche [KW19]
+[Snapshot- folgt nächste Woche](http://second-system.de/tests/week3/MagnumOpus.html)
+## Florian
+> Hatte neben den anderen Modulen wieder nicht so viel Zeit. Für den ersten Milestone fehlen jetzt aber nur noch die Level-Übergänge und das sollte in den nächsten Tagen schaffbar sein.
+
+## Sebastian
+> 
