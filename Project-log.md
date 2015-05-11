@@ -40,4 +40,7 @@
 > Hatte neben den anderen Modulen wieder nicht so viel Zeit. Für den ersten Milestone fehlen jetzt aber nur noch die Level-Übergänge und das sollte in den nächsten Tagen schaffbar sein.
 
 ## Sebastian
-> 
+> Wie geplant habe ich den Sprite-Renderer so angepasst, dass die Größe des Objekts auf die Größe der zugrunde liegende Textur angepasst wird.
+> Zudem habe ich in Absprache mit Flo einige Optimierungen am Code vorgenommen.
+> UV-Koordinaten werden nun automatisiert berechnet und übergeben.
+> In der nächsten Woche wird mein Hauptaugenmerk auf der Implementierung von Animationen liegen.
