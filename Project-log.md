@@ -35,7 +35,7 @@
 
 
 # 3. Woche [KW19]
-[Snapshot- folgt nächste Woche](http://second-system.de/tests/week3/MagnumOpus.html)
+[Snapshot](http://second-system.de/tests/week3/MagnumOpus.html)
 ## Florian
 > Hatte neben den anderen Modulen wieder nicht so viel Zeit. Für den ersten Milestone fehlen jetzt aber nur noch die Level-Übergänge und das sollte in den nächsten Tagen schaffbar sein.
 
@@ -45,3 +45,11 @@
 > UV-Koordinaten werden nun automatisiert berechnet und übergeben.
 >
 > In der nächsten Woche wird mein Hauptaugenmerk auf der Implementierung von Animationen liegen.
+
+# 4. Woche [KW20]
+[Snapshot](http://second-system.de/tests/week4/MagnumOpus.html)
+## Florian
+> Viele lange Bahnfahrten und damit auch viel Produktivität. Der erste Milestone (first playable) ist geschafft und jetzt gehts an die letzte Kernmechanik (Elemente) und Eyecandy (Partikel, Sound, ...).
+
+## Sebastian
+> 
