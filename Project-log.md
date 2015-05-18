@@ -52,4 +52,4 @@
 > Viele lange Bahnfahrten und damit auch viel Produktivität. Der erste Milestone (first playable) ist geschafft und jetzt gehts an die letzte Kernmechanik (Elemente) und Eyecandy (Partikel, Sound, ...).
 
 ## Sebastian
-> 
+> Das Animationssystem ist nun implementiert. Das weitere Vorgehen und meine Planung der kommenden Wochen besprechen wir auf unserem nächsten Treffen.
