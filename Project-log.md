@@ -61,4 +61,4 @@
 > Als nächstest steht bei mir dann nach wie vor das Partikel-System an, das wir für eine vernünftige Repräsentation der Elemente brauchen werden.
 
 ## Sebastian
-> 
+> Diese Woche habe ich das Animationssystem leicht überarbeitet, sowie einige Code-Anpassungen im Tilemap-Renderer sowie der Sprite-Batch eingearbeitet. In den kommenden Wochen werde ich noch einige weitere Änderungen am Animationssystem einpflegen und mich dann auf das Thema Sound / Musik, sowie die Erweiterung des Tilemap-Renderers bezüglich dynamischen Tiles konzentrieren.
