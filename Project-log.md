@@ -53,3 +53,12 @@
 
 ## Sebastian
 > Das Animationssystem ist nun implementiert. Das weitere Vorgehen und meine Planung der kommenden Wochen besprechen wir auf unserem nächsten Treffen.
+
+# 5. Woche [KW21]
+[Snapshot](http://second-system.de/tests/week5/MagnumOpus.html)
+## Florian
+> Ich konnte einige kritische Bugs finden und beheben und hab Verbesserungen am State & Combat System sowie an der Engine (ECS & Renderer) durchgeführt, damit wir für die nun folgenden Erweiterungen eine möglichst gute Grundlage haben.
+> Als nächstest steht bei mir dann nach wie vor das Partikel-System an, das wir für eine vernünftige Repräsentation der Elemente brauchen werden.
+
+## Sebastian
+> 
