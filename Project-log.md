@@ -62,3 +62,13 @@
 
 ## Sebastian
 > Diese Woche habe ich das Animationssystem leicht überarbeitet, sowie einige Code-Anpassungen im Tilemap-Renderer sowie der Sprite-Batch eingearbeitet. In den kommenden Wochen werde ich noch einige weitere Änderungen am Animationssystem einpflegen und mich dann auf das Thema Sound / Musik, sowie die Erweiterung des Tilemap-Renderers bezüglich dynamischen Tiles konzentrieren.
+
+
+# 6. Woche [KW22]
+[Snapshot](TODO)
+## Florian
+> 
+
+## Sebastian
+> Das Animationssystem ist nun weitestgehend programmiert und in die Programmumgebung eingebettet. Animationen können nun mit der Sprite-Component zugewiesen werden. Nun werden auch State-Changes und Abspielmodulation richtig verwendet. 
+>Ich habe bereits angefangen mich um die Thematik Sound / Musik zu kümmern, dies werde ich höchstwahrscheinlich auch in den kommenden 2 Wochen noch weiter ausbauen.
