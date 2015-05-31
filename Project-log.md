@@ -70,5 +70,5 @@
 > 
 
 ## Sebastian
-> Das Animationssystem ist jetzt weitestgehend programmiert und in die Programmumgebung eingebettet. Animationen können nun mit der Sprite-Component zugewiesen werden. Es werden State-Changes und Abspielmodulation richtig verwendet. 
+> Das Animationssystem ist jetzt vollständig programmiert und in die Programmumgebung eingebettet. Animationen können nun mit der Sprite-Component zugewiesen werden. Es werden State-Changes und Abspielmodulation richtig verwendet. 
 >Ich habe bereits angefangen mich um die Thematik Sound / Musik zu kümmern, dies werde ich höchstwahrscheinlich auch in den kommenden 2 Wochen noch weiter ausbauen.
