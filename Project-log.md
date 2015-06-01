@@ -65,9 +65,10 @@
 
 
 # 6. Woche [KW22]
-[Snapshot](TODO)
+[Snapshot](http://second-system.de/tests/week6/MagnumOpus.html)
 ## Florian
-> 
+> Ich hatte ein bisschen damit zu kämpfen eine optimale API für das Partikel-System zu entwerfen. Bin jetzt aber soweit, dass ich in der kommenden Woche mit der Umsetzung fertig werden dürfte.
+> Allerdings habe ich endlich den UI-Code aufgeräumt und ein ganz ansehnliches HUD eingebaut.
 
 ## Sebastian
 > Das Animationssystem ist jetzt vollständig programmiert und in die Programmumgebung eingebettet. Animationen können nun mit der Sprite-Component zugewiesen werden. Es werden State-Changes und Abspielmodulation richtig verwendet. 
