@@ -73,3 +73,11 @@
 ## Sebastian
 > Das Animationssystem ist jetzt vollständig programmiert und in die Programmumgebung eingebettet. Animationen können nun mit der Sprite-Component zugewiesen werden. Es werden State-Changes und Abspielmodulation richtig verwendet. 
 >Ich habe bereits angefangen mich um die Thematik Sound / Musik zu kümmern, dies werde ich höchstwahrscheinlich auch in den kommenden 2 Wochen noch weiter ausbauen.
+
+# 6. Woche [KW22]
+[Snapshot](http://second-system.de/tests/week7/MagnumOpus.html)
+## Florian
+> Das Partikel-System funktioniert jetzt soweit, mit der Integration in das ECS bin ich aber noch nicht komplett fertig. Das und die Implementierung der Elemente wird mich dann wohl auch in den nächsten Wochen beschäftigen (die Erweiterung des Level-Generators bekomme ich imho nebenbei hin).
+
+## Sebastian
+>
