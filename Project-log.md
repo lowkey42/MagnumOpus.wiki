@@ -81,4 +81,5 @@
 
 ## Sebastian
 > Bedauerlicherweise habe ich durch den Versuch auf SDL_Mixer 1.2 für Emscripten downzugraden einiges an Zeit verloren, die ich eigentlich in die weitere Implementierung stecken wollte. Es stellte sich heraus, dass die Verwendung der RWOPS-Struktur sich von SDL 1 zu 2 geändert hat und somit mit SDL_Mixer 1.2, welches SDL 1 benötigt, nicht mehr verwendbar war mit unserer aktuellen Umgebung, wenn Musik weiterhin über den Assetmanager geladen werden sollte.
+>
 > Dennoch habe ich es geschafft die Sound_Component & das Sound_System vollständig zu integrieren. Die letzten Schritte sind nun die logische Programmierung für Abspielen der Sounds, Prüfen auf bereits spielende Sounds, sowie Fading und positionales abspielen. Ich rechne damit, dass ich damit zeitnah fertig werden sollte.
