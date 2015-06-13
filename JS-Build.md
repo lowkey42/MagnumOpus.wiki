@@ -13,8 +13,7 @@ Anmerkungen
   * MagnumOpus.html.mem
   * MagnumOpus.js
 
-
-== SDL2_mixer ==
+## SDL2_mixer
 Um gegen SDL2_mixer zu linken müssen folgende Modifikationen vorgenommen werden:
 * USE_SDL_MIXER zu /usr/lib/emscripten/src/settings.js hinzufügen (analog zu USE_SDL_IMAGE)
 * Port in /usr/lib/emscripten/tools/ports anlegen
