@@ -17,8 +17,8 @@ Anmerkungen
 Um gegen SDL2_mixer zu linken müssen folgende Modifikationen vorgenommen werden:
 * USE_SDL_MIXER zu /usr/lib/emscripten/src/settings.js hinzufügen (analog zu USE_SDL_IMAGE)
 * Port in /usr/lib/emscripten/tools/ports anlegen
-  * __init__.py: sdl_mixer in import und ports-Liste
-  * sdl_mixer.py mit folgendem Inhalt:
+  * `__init__.py`: sdl_mixer in import und ports-Liste
+  * `sdl_mixer.py` mit folgendem Inhalt:
 ```python
 import os, shutil, logging
 
