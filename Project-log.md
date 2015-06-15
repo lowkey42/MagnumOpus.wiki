@@ -90,4 +90,4 @@
 > Bei den gesetzten Aufgaben bin ich leider nicht groß weitergekommen aber ich konnte das Sound-System nach JS portieren und alle noch offenen Bugs beheben. Die einzigen beiden Showstopper sind damit also meine beiden Aufgaben: Elemente und Level-Generator
 
 ## Sebastian
->
+> Eine wunderschöne Sommergrippe hat leider meine Planung diese Woche ziemlich aus der Bahn geworfen. Ich habe zum Anfang der Woche die Sound- & Musikverwaltung weiter optimiert. Florian hat die Channelverwaltung optimiert, sodass ich in der kommenden Woche mich nun weiter auf winkel- & positionsgetreue Implementation der Sounds und Fade-in / Fade-out der Musik konzentrieren kann. Sounds sind jetzt bereits an die blueprints anhängbar und spielen ordnungsgemäßg ab.
