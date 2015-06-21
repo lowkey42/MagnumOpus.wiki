@@ -99,4 +99,6 @@
 > Im Laufe der nächsten Woche könnte ich mit den Änderungen am Kampfsystem auch noch fertig werden, neben dem Fachseminar & den anderen Vorlesungen wird es aber wahrscheinlich etwas eng werden.
 
 ## Sebastian
->
+> Diese Woche habe ich mich nicht wirklich intensiv mit dem Projekt beschäftigt.
+> Florian hatte bereits die Positions- & Winkelanpassung für die Sounds übernommen.
+> In der nächsten Woche werde ich noch einige kleinere Fehler im Soundsystem entfernen, sowie kleinere Optimierungen einpflegen. Im Anschluss werde ich mich mit dem Thema GUI auseinandersetzen.
