@@ -91,3 +91,12 @@
 
 ## Sebastian
 > Eine wunderschöne Sommergrippe hat leider meine Planung diese Woche ziemlich aus der Bahn geworfen. Ich habe zum Anfang der Woche die Sound- & Musikverwaltung weiter optimiert. Florian hat die Channelverwaltung optimiert, sodass ich in der kommenden Woche mich nun weiter auf winkel- & positionsgetreue Implementation der Sounds und Fade-in / Fade-out der Musik konzentrieren kann. Sounds sind jetzt bereits an die blueprints anhängbar und spielen ordnungsgemäßg ab.
+
+# 9. Woche [KW25]
+[Snapshot](http://second-system.de/tests/week9/MagnumOpus.html)
+## Florian
+> Ich hab ein Loot-System geschrieben, damit die Elemente gespwaned werden, den Partikel-Renderer ins ECS integriert, einen schicken Renderer für die Element-Anzeige im HUD gebaut und einen ganzen Haufen Bugs erschlagen.
+> Im Laufe der nächsten Woche könnte ich mit den Änderungen am Kampfsystem auch noch fertig werden, neben dem Fachseminar & den anderen Vorlesungen wird es aber wahrscheinlich etwas eng werden.
+
+## Sebastian
+>
