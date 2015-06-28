@@ -102,3 +102,12 @@
 > Diese Woche habe ich mich nicht wirklich intensiv mit dem Projekt beschäftigt.
 > Florian hatte bereits die Positions- & Winkelanpassung für die Sounds übernommen.
 > In der nächsten Woche werde ich noch einige kleinere Fehler im Soundsystem entfernen, sowie kleinere Optimierungen einpflegen. Im Anschluss werde ich mich mit dem Thema GUI auseinandersetzen.
+
+# 10. Woche [KW26]
+[Snapshot](http://second-system.de/tests/week10/MagnumOpus.html)
+## Florian
+> Wie erwartet hatte ich neben den anderen Modulen nicht viel Zeit zu erübrigen. Das spawnen und einsammeln von Elementen ist jetzt aber implementiert.
+> Nächste Woche wird es denke ich nicht anders aussehen und da ich in KW28 planmäßig ausfalle, verschiebe ich den Milestone mal vorsorglich auf Ende Juli.
+
+## Sebastian
+> 
