@@ -110,4 +110,5 @@
 > Nächste Woche wird es denke ich nicht anders aussehen und da ich in KW28 planmäßig ausfalle, verschiebe ich den Milestone mal vorsorglich auf Ende Juli.
 
 ## Sebastian
-> 
+> Ich habe diese Woche noch einmal die Sound-Darstellung dahingehend überarbeitet, dass rechts-links-Audio nun richtig positioniert und wiedergeben wird. Zudem habe ich einige Optimierungen und Reduktionen am Code vorgenommen, sowie einige kleinere Bugs gefixed.
+>Anschließend habe ich begonnen mit dem Thema "Menu" zu widmen und werde dies auch die nächsten Wochen fortsetzen.
