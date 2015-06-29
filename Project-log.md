@@ -112,4 +112,4 @@
 ## Sebastian
 > Ich habe diese Woche noch einmal die Sound-Darstellung dahingehend überarbeitet, dass rechts-links-Audio nun richtig positioniert und wiedergeben wird. Zudem habe ich einige Optimierungen und Reduktionen am Code vorgenommen, sowie einige kleinere Bugs gefixed.
 >
->Anschließend habe ich begonnen mit dem Thema "Menu" zu widmen und werde dies auch die nächsten Wochen fortsetzen.
+>Anschließend habe ich begonnen mich dem Thema "Menu" zu widmen und werde dies auch die nächsten Wochen fortsetzen.
