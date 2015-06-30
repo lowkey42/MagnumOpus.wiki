@@ -1,4 +1,4 @@
-![Windows 8 Image](http://winblog.blob.core.windows.net/win/sites/2/2012/02/1537.Win8Logo_5F00_01_5F00_008485DD.jpg)
+![Windows 8 Image](http://news.microsoft.com/wp-content/uploads/2014/08/windows-logo.png)
 
 <table>
   <tr>
