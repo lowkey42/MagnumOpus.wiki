@@ -8,7 +8,7 @@
   </tr><tr>
     <td><a href="https://github.com/lowkey42/medienprojekt/wiki/TDM-GCC-Mingw64-Installation#sdl">#SDL</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/TDM-GCC-Mingw64-Installation#sdl_mixer">#SDL_Mixer</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/TDM-GCC-Mingw64-Installation#sdl_mixer">#SDL Mixer</a></td>
   </tr><tr>
     <td><a href="https://github.com/lowkey42/medienprojekt/wiki/TDM-GCC-Mingw64-Installation#glew">#GLEW</a></td>
   </tr><tr>
