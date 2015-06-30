@@ -4,19 +4,21 @@
   <tr>
     <td><strong>Content Overview:</strong></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#basics">#Basics</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#basics">#Basics</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#sdl">#SDL</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#sdl">#SDL</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#glew">#GLEW</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#sdl_mixer">#SDL_Mixer</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#zlib-x64">#ZLIB x64</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#glew">#GLEW</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#environment-variables">#Env. Variables</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#zlib-x64">#ZLIB x64</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#git-config">#Git Config</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#environment-variables">#Env. Variables</a></td>
   </tr><tr>
-    <td><a href="https://github.com/lowkey42/magnumOpus/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#using-win-askpass">#win-askpass</a></td>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#git-config">#Git Config</a></td>
+  </tr><tr>
+    <td><a href="https://github.com/lowkey42/medienprojekt/wiki/Win8%3A-GLEW-%7C-SDL-%7C-TDM-GCC-Mingw64-Installation#using-win-askpass">#win-askpass</a></td>
   </tr>
 </table>
 
