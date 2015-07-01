@@ -16,3 +16,45 @@ Grafische Effekte (nice to have)
 
 Sonstiges
 * https://www.spieleprogrammierer.de/16-eingabe-audio-physik-netzwerk-scripting-und-ki/23916-2d-multiplayer-kamera-und-maximale-spielerentfernung/page-2/?s=39cb6bb73af102ff565db7e739d2db8553cfdef6
+
+
+# Elemente
+**Basis Elemente:**
+* Hitze
+* Kälte
+* Wasser
+* Stein
+* Elektrizität (Blitze)
+* Gas
+
+**Kombinationen**
+* Hitze + Gas => Feuer
+* Hitze + Kälte => Wind
+* Hitze + Stein => Feuerball
+* Hitze + Stein + Gas => Feuerball + Explosion
+* Hitze + Wasser => Dampf
+* Kälte + Wasser => Eis
+* Kälte + Stein => Eis Geschoss
+* Kälte + Stein + Wasser => Eis Geschoss + "Explosion"
+* Wasser + Gas => Gift Geschoss
+* Wasser + Gas + Stein => Gift Geschoss + "Explosion"
+* Wasser + Elektrizität => ☠
+* Elektrizität + Hitze + Gas => Plasma Geschoss
+
+**Effekte**
+|   			|   	|
+|---			|---	|
+| **Hitze**   		| TODO   	|
+| **Kälte**  		| TODO  	|
+| **Wasser**  		| TODO  	|
+| **Stein**  		| TODO  	|
+| **Elektrizität** 	| TODO  	|
+| **Gas**  		| TODO  	|
+| **Feuer**  		| TODO  	|
+| **Wind**  		| TODO  	|
+| **Feuerball**  	| TODO  	|
+| **Dampf**  		| TODO  	|
+| **Eis**  		| TODO  	|
+| **Eis Geschoss**  	| TODO  	|
+| **Gift Geschoss**  	| TODO  	|
+| **Plasma Geschoss**	| TODO  	|
