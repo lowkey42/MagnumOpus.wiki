@@ -42,8 +42,9 @@ Sonstiges
 * Elektrizität + Hitze + Gas => Plasma Geschoss
 
 **Effekte**
+
 | Element		| Effekt  	|
-|---|---|
+| --------------------- | ------------- |
 | **Hitze**   		| TODO   	|
 | **Kälte**  		| TODO  	|
 | **Wasser**  		| TODO  	|
