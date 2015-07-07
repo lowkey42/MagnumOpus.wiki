@@ -113,3 +113,11 @@
 > Ich habe diese Woche noch einmal die Sound-Darstellung dahingehend überarbeitet, dass rechts-links-Audio nun richtig positioniert und wiedergeben wird. Zudem habe ich einige Optimierungen und Reduktionen am Code vorgenommen, sowie einige kleinere Bugs gefixed.
 >
 >Anschließend habe ich begonnen mich dem Thema "Menu" zu widmen und werde dies auch die nächsten Wochen fortsetzen.
+
+# 10. Woche [KW27]
+[Snapshot](insert hyperlink here)
+## Florian
+> 
+
+## Sebastian
+> Ich habe mich diese Wochen nicht mit dem Projekt beschäftigt. Dies wird sich auch in kommender Woche mit großer Wahrscheinlichkeit fortsetzen, da ich mich auf 2 Vorträge vorbereiten muss.
