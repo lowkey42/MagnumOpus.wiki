@@ -121,3 +121,11 @@
 
 ## Sebastian
 > Ich habe mich diese Wochen nicht mit dem Projekt beschäftigt. Dies wird sich auch in kommender Woche mit großer Wahrscheinlichkeit fortsetzen, da ich mich auf 2 Vorträge vorbereiten muss.
+
+# 10. Woche [KW28]
+[Snapshot](insert hyperlink here)
+## Florian
+> 
+
+## Sebastian
+> Wie bereits vorherzusehen war, habe ich mich auch diese Woche nicht mit dem Projekt beschäftigt, sondern meine Kapazitäten den anderen Modulen gewidment, vornehmlich meinen beiden Vorträgen in der übernächsten Woche.
