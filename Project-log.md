@@ -114,7 +114,7 @@
 >
 >Anschließend habe ich begonnen mich dem Thema "Menu" zu widmen und werde dies auch die nächsten Wochen fortsetzen.
 
-# 10. Woche [KW27]
+# 11. Woche [KW27]
 [Snapshot](insert hyperlink here)
 ## Florian
 > 
@@ -122,7 +122,7 @@
 ## Sebastian
 > Ich habe mich diese Wochen nicht mit dem Projekt beschäftigt. Dies wird sich auch in kommender Woche mit großer Wahrscheinlichkeit fortsetzen, da ich mich auf 2 Vorträge vorbereiten muss.
 
-# 10. Woche [KW28]
+# 12. Woche [KW28]
 [Snapshot](insert hyperlink here)
 ## Florian
 > 
