@@ -115,17 +115,26 @@
 >Anschließend habe ich begonnen mich dem Thema "Menu" zu widmen und werde dies auch die nächsten Wochen fortsetzen.
 
 # 11. Woche [KW27]
-[Snapshot](insert hyperlink here)
+[Snapshot](http://second-system.de/tests/week10/MagnumOpus.html)
 ## Florian
-> 
+> Wie abzusehen, habe ich in dieser Woche nicht am Projekt arbeiten können.
 
 ## Sebastian
 > Ich habe mich diese Wochen nicht mit dem Projekt beschäftigt. Dies wird sich auch in kommender Woche mit großer Wahrscheinlichkeit fortsetzen, da ich mich auf 2 Vorträge vorbereiten muss.
 
 # 12. Woche [KW28]
-[Snapshot](insert hyperlink here)
+[Snapshot](http://second-system.de/tests/week10/MagnumOpus.html)
 ## Florian
-> 
+> Planmäßiger Urlaub
 
 ## Sebastian
 > Wie bereits vorherzusehen war, habe ich mich auch diese Woche nicht mit dem Projekt beschäftigt, sondern meine Kapazitäten den anderen Modulen gewidment, vornehmlich meinen beiden Vorträgen in der übernächsten Woche.
+
+
+# 13. Woche [KW29]
+[Snapshot](http://second-system.de/tests/week13/MagnumOpus.html)
+## Florian
+> Zurück aus der kreativen Schaffenspause. Kombination von Elementen und damit der Wechsel zwischen verschiedenen Waffen ist umgesetzt. Jetzt fehlen nur noch die andauernden Effekte (verbrennen, verlangsamen, etc.) für die verschiedenen Elemente.
+
+## Sebastian
+> 
