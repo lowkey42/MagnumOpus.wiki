@@ -138,3 +138,12 @@
 
 ## Sebastian
 > 
+
+
+# 14. Woche [KW30]
+[Snapshot](http://second-system.de/tests/week14/MagnumOpus.html)
+## Florian
+> Verschiedene Schadensarten (physisch, feuer, kälte, etc.) inkl. Resistenzen von Gegnern sind implementiert. Komplexere andauernde Effekte sowie Content/Gegner die die neuen Features nutzen fehlen aber noch.
+
+## Sebastian
+> 
