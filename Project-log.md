@@ -147,3 +147,12 @@
 
 ## Sebastian
 > 
+
+
+# 15. Woche [KW31]
+[Snapshot](http://second-system.de/tests/week15/MagnumOpus.html)
+## Florian
+> Andauernde Effekte und soziemlich alles was an Code noch für die Elemente nötig war sind fertig. Alles was wir jetzt noch brauchen ist mehr Content (Daten zu Element-Interaktion) und die paar notwendigen Menüs.
+
+## Sebastian
+> 
