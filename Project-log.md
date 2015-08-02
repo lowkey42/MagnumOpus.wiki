@@ -137,7 +137,7 @@
 > Zurück aus der kreativen Schaffenspause. Kombination von Elementen und damit der Wechsel zwischen verschiedenen Waffen ist umgesetzt. Jetzt fehlen nur noch die andauernden Effekte (verbrennen, verlangsamen, etc.) für die verschiedenen Elemente.
 
 ## Sebastian
-> 
+> Diese Woche habe ich mich nicht mit dem Projekt näher beschäftigt.
 
 
 # 14. Woche [KW30]
@@ -146,8 +146,7 @@
 > Verschiedene Schadensarten (physisch, feuer, kälte, etc.) inkl. Resistenzen von Gegnern sind implementiert. Komplexere andauernde Effekte sowie Content/Gegner die die neuen Features nutzen fehlen aber noch.
 
 ## Sebastian
-> 
-
+> Ich habe meine freie Zeit genutzt um mich auf die 2 Vorträge, die ich zu halten habe, vorzubereiten. Daneben habe ich keine weitere Zeit für das Projekt aufgebracht.
 
 # 15. Woche [KW31]
 [Snapshot](http://second-system.de/tests/week15/MagnumOpus.html)
@@ -155,4 +154,5 @@
 > Andauernde Effekte und soziemlich alles was an Code noch für die Elemente nötig war sind fertig. Alles was wir jetzt noch brauchen ist mehr Content (Daten zu Element-Interaktion) und die paar notwendigen Menüs.
 
 ## Sebastian
-> 
+> Aufgrund einer anstehenden Klausur und Entwicklungen im persönlichen Umfeld habe ich nicht die Zeit finden können, mich intensiver mit dem Projekt auseinanderzusetzen. Geplant ist, dass ich in der kommenden Woche mich wieder um den Bereich UI und zudem um den Bereich Contenterweiterung kümmere. Da allerdings in der kommenden Woche noch meine letzte Klausur ansteht, werde ich auch wieder Zeit dahingehend investieren.
+> Nach der Klausurenphase sollte ich mich wieder mehr dem Projekt und um dessen Entwicklung kümmern können.
