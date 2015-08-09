@@ -156,3 +156,12 @@
 ## Sebastian
 > Aufgrund einer anstehenden Klausur und Entwicklungen im persönlichen Umfeld habe ich nicht die Zeit finden können, mich intensiver mit dem Projekt auseinanderzusetzen. Geplant ist, dass ich in der kommenden Woche mich wieder um den Bereich UI und zudem um den Bereich Contenterweiterung kümmere. Da allerdings in der kommenden Woche noch meine letzte Klausur ansteht, werde ich auch wieder Zeit dahingehend investieren.
 > Nach der Klausurenphase sollte ich mich wieder mehr dem Projekt und um dessen Entwicklung kümmern können.
+
+
+# 16. Woche [KW32]
+[Snapshot](http://second-system.de/tests/week16/MagnumOpus.html)
+## Florian
+> Die wichtigsten Interaktionen sind abgebildet und es gibt jetzt verschiedene Endgegner, jeweils mit eigenen Fähigkeiten und Resistenzen. Außerdem hab ich dem Spiel ein paar post effects (Bloom, Beleuchtung) und neue Texturen spendiert.
+> Die letzten verbleibenden Interaktionen werde ich dem nächst auch noch niederschreiben und danach geht's dann nur noch an weitere polishing.
+
+## Sebastian
