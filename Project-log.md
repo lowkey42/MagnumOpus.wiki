@@ -166,3 +166,4 @@
 > Die letzten verbleibenden Interaktionen werde ich demnächst auch noch niederschreiben und danach geht's dann nur noch an weitere polishing.
 
 ## Sebastian
+> Ich habe mich diese Woche nicht mit dem Projekt beschäftigt.
