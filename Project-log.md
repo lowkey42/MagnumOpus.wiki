@@ -162,6 +162,7 @@
 [Snapshot](http://second-system.de/tests/week16/MagnumOpus.html)
 ## Florian
 > Die wichtigsten Interaktionen sind abgebildet und es gibt jetzt verschiedene Endgegner, jeweils mit eigenen Fähigkeiten und Resistenzen. Außerdem hab ich dem Spiel ein paar post effects (Bloom, Beleuchtung) und neue Texturen spendiert.
-> Die letzten verbleibenden Interaktionen werde ich dem nächst auch noch niederschreiben und danach geht's dann nur noch an weitere polishing.
+>
+> Die letzten verbleibenden Interaktionen werde ich demnächst auch noch niederschreiben und danach geht's dann nur noch an weitere polishing.
 
 ## Sebastian
