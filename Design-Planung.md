@@ -59,3 +59,14 @@ Sonstiges
 | **Eis Geschoss**  	| TODO  	|
 | **Gift Geschoss**  	| TODO  	|
 | **Plasma Geschoss**	| TODO  	|
+
+Anmerkung: Bis auf folgende Kombinationen sind alle möglichen Permutationen implementiert:
+* 'frost', 'gas'
+* 'frost', 'gas', 'water'
+* 'frost', 'gas', 'stone'
+* 'frost', 'gas', 'water', 'stone'
+* 'gas', 'stone'
+* 'water', 'stone'
+* 'fire', 'water', 'stone'
+* 'fire', 'frost', 'gas'
+* 'fire', 'frost', 'water'
