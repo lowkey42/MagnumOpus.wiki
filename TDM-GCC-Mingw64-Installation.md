@@ -38,17 +38,16 @@
 10.	copy _\SDL*\x86_64-w64-mingw32\include_ to _\TDM\include_
 11.	copy _\SDL^\x86_64-w64-mingw32\bin\SDL*.dll_ to _\TDM\bin_
 12.	copy _\SDL2*\x86_64-w64-mingw32\lib_ to _\TDM\lib_
-13.	acquire fixed _sdl_platform.h_ via web and override the original file
 
 ## SDL Mixer
-14.      copy _\SDL_Mixer*\x86_64-w64-mingw32\bin to _\TDM\bin_
-15.      copy _\SDL_Mixer*\x86_64-w64-mingw32\include\SDL2 to _\TDM\include\SDL2_
-16.      copy _\SDL_Mixer*\x86_64-w64-mingw32\lib to _\TDM\lib\_
+13.      copy _\SDL_Mixer*\x86_64-w64-mingw32\bin to _\TDM\bin_
+14.      copy _\SDL_Mixer*\x86_64-w64-mingw32\include\SDL2 to _\TDM\include\SDL2_
+15.      copy _\SDL_Mixer*\x86_64-w64-mingw32\lib to _\TDM\lib\_
 
 ## GLEW
-17.	run MSYS Tool which has been previously downloaded
-18.	change directory where you downloaded glew*.tar.gz to
-19.	run the following commands:
+16.	run MSYS Tool which has been previously downloaded
+17.	change directory where you downloaded glew*.tar.gz to
+18.	run the following commands:
   1.    tar -xf glew*.tgz
   2.    cd glew*
   3.	export SYSTEM=mingw
@@ -56,24 +55,23 @@
   5.	make all
   6.	make install
 
-20.	copy _\<target directory\>subfolders_ content into corresponding TDM subfolders
+19.	copy _\<target directory\>subfolders_ content into corresponding TDM subfolders
 
 ## ZLIB x64
-21.	copy _\zlib\bin to _\TDM\bin_
-22.	copy _\zlib\bin to _\Git\bin_
-23.	copy _\zlib\include_ to _\TDM\include_
-24.	copy _\zlib\lib_ to _\TDM\lib_
+20.	copy _\zlib\bin to _\TDM\bin_
+21.	copy _\zlib\bin to _\Git\bin_
+22.	copy _\zlib\include_ to _\TDM\include_
+23.	copy _\zlib\lib_ to _\TDM\lib_
 
 ## Environment variables
-25.     add _\<directory\>\TDM\include_ to PATH
-26.	add _\<directory\>\Git\bin_ to PATH
-27.     add CMAKE with value _\<directory\>\TDM\bin_
-28.	add SDL2 with value _\<directory\>\TDM\bin_
-29.	add GLEW_INCLUDE_DIR with value _\<directory\>\TDM\include\GL_
-
+24.     add _\<directory\>\TDM\include_ to PATH
+25.	add _\<directory\>\Git\bin_ to PATH
+26.     add CMAKE with value _\<directory\>\TDM\bin_
+27.	add SDL2 with value _\<directory\>\TDM\bin_
+28.	add GLEW_INCLUDE_DIR with value _\<directory\>\TDM\include\GL_
 
 ## Git config
-30.	git config --global push.default simple
+29.	git config --global push.default simple
 
 
 <br/>
