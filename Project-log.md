@@ -167,3 +167,12 @@
 
 ## Sebastian
 > Ich habe mich diese Woche nicht mit dem Projekt beschäftigt.
+
+
+# 17. Woche [KW33]
+## Florian
+> Hab von meiner Seite alles wichtige erledigt und schlage mich jetzt noch bis zur Abgabe mit dem Menü und den letzten Polishing-Versuchen rum.
+
+## Sebastian
+>
+
