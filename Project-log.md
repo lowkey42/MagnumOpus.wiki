@@ -174,5 +174,5 @@
 > Hab von meiner Seite alles wichtige erledigt und schlage mich jetzt noch bis zur Abgabe mit dem Menü und den letzten Polishing-Versuchen rum.
 
 ## Sebastian
->
+> Ich hatte versucht die Menüs zu implementieren, bin jedoch zu der Einsicht gekommen, dass ich dies nicht mehr bis zur Finalen Abgabe schaffen würde, daher habe ich die Implementierung an Florian übergeben. Ich konzentriere mich bis zur Abgabe auf das Testen, da ich in der kommenden Woche vorerst auch nicht in Trier sein werde.
 
