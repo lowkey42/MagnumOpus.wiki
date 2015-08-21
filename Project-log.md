@@ -176,3 +176,39 @@
 ## Sebastian
 > Ich hatte versucht die Menüs zu implementieren, bin jedoch zu der Einsicht gekommen, dass ich dies nicht mehr bis zur Finalen Abgabe schaffen würde, daher habe ich die Implementierung an Florian übergeben. Ich konzentriere mich bis zur Abgabe auf das Testen, da ich in der kommenden Woche vorerst auch nicht in Trier sein werde.
 
+
+
+***
+[Abgabenversion (V1.0)](http://second-system.de/tests/v1.0/MagnumOpus.html)
+
+# Postmortem (Florian)
+Insgesamt ist der Projektablauf sowie das Endergebnis sehr positiv zu bewerten. Alle wichtigen im vorhinein festgelegten Features (Levelgenerierung, Kampfsystem, Elemente) konnten wie geplant umgesetzt werden und es ist auch noch ausreichend Zeit für zusätzliche Erweiterungen geblieben (lokaler Multiplayer, Grafik-Effekte, online Highscore). Da auch im Laufe des Projektes kein Artist mehr requiriert werden konnte und auch als Ergebnis der ersten Tests des Gameplays, wurden einige kleinere Änderungen am Design vorgenommen (weniger Gegenervarianz, weniger Elemente, keine manuell gebauten Levelabschnitte), die grundlegende Vision war davon aber nicht betroffen.
+
+Der Projektstart lief (vor allem aufgrund der guten Vorbereitung) sehr flüssig, wodurch die grundlegenden Funktionen (Grafik, Steuerung) bereits sehr schnell in einfacher Form zur Verfügung standen. Gegen Ende gab es in der Projektplanung leichte Schwächen, wodurch es zu einer leichten Verzögerung beim Erreichen der Milestones kam.
+
+## Was gut lief ##
+Das ECS und das Screen-Konzept haben zu einer sauberen und vergleichsweise einfachen Strukturierung der Klassen beigetragen. Aufgrund der im ECS verwendeten Datenstrukturen (zusammenhängender Speicherbereich für Komponenten eines Typs und Lookup-Table für Verbindung von Entities mit Komponenten), ist die Performance während der gesamten Entwicklungszeit kein Problem gewesen, was auf lange Sicht einiges an Arbeitszeit eingespart haben dürfte.
+
+Die denke ich beste Entscheidung die ich getroffen habe, ist der sehr starke Fokus auf eine datengetriebene Entwicklung. Da nahezu alle Konstanten und Parameter (Archetypen von Entities, Droprates, Levelaufbau, etc.) als Dateien vorliegen und der Assetmanager Ressourcen zur Laufzeit automatisch nachladen kann, wurde gerade die Anpassungen an Texturen/Animationen und die Feinabstimmung des Gameplays sehr erleichtert und beschleunigt.
+
+Ein etwas zweischneidiges Schwert war dagegen die Entscheidung möglichst alle Teile des Projektes selbst zu programmieren und nur auf das Minimum an 3rd-Party Libraries zurückzugreifen (OpenGL, SDL für Sound, Steuerung und Fenstererzeugung, glm für mathematische Strukturen, SOIL für das Laden von Grafiken und physicsFS als Dateisystem-Abstraktion). Dadurch hat sich der Aufwand zwar deutlich erhöht und es sind einige Fehler aufgetreten die mit einem fertigen Framework hätten vermieden werden können, allerdings hatten wir dadurch auch einiges an Freiheiten und ich konnte Zahlreiche neue Erkenntnisse gewinnen. Nur aufgrund dieser Entscheidung war auch eine einfache Portierung nach JavaScript möglich, da kaum Rücksicht auf fremden Code genommen werden musste und auftretende Probleme/ Inkompatibilitäten schnell und gezielt angegangen werden konnten.
+
+Eine kleiner Teil des System der besonders hervorzuheben ist, ist unserer Error/Signal-Handler. Dieser wird bei jedem auftretenden Fehler aufgerufen und bricht die Ausführung des Programms mit einem menschenlesbaren Stacktrace (Auflistung der Funktionen mit Dateiname und Zeilennummern) ab. Dadurch konnten wir viele Fehler frühzeitig erkennen und auch sehr seltenen Fehler relativ gut lokalisieren. In Verbindung mit der hervorragenden Unterstützung durch Clang (Static-Analysis und Sanitize) und regelmäßigen Tests mit Valgrind konnten wir ein Produkt mit sehr wenig kritischen Fehlern abliefern.
+
+Insgesamt bin ich vor allem mit dem Assetmanager und den grundlegenden Datenstrukturen wie dem ECS sehr zufrieden und konnte einiges an neuen Erkenntnissen aus der Entwicklung mitnehmen.
+
+
+## Was nicht so gut lief ##
+Das größte Problem (das sich auch durch das gesamte Projekt gezogen hat) war ohne Frage die Entscheidung für ein synchrones Eventsystem. Ursprünglich aufgrund der einfacheren Struktur und des Performancevorteils gewählt, hat diese Datenstruktur - die im Kern des Projektes liegt - eine Vielzahl von Fehlern verursacht (Undefined Behavior, use after free, Segfaults) und hatte im nachhinein einen nur geringen Einfluss auf die Gesamtperformance. Um den dadurch entstandenen Problemen zu begegnen mussten viele andere Teile des Systems komplexer gestaltet werden und es gibt deutlich mehr Abhängigkeiten zwischen Subsystemen als mit einem alternativen Ansatz nötig gewesen wären.
+
+**Lessons learned:** In Zukunft würde ich den Gameplaycode mit einem zentralen Messagebus entwerfen, an den alle Subsysteme Nachrichten senden können, welche dann in Mailboxen (multiple producer single consumer queue) bei den als Empfängern registrierten Systemen eingereiht werden. Dadurch würden sich denke ich die Abhängigkeiten zwischen den Systemen deutlich reduzieren lassen (sowohl was direkte Kommunikation als auch was die Ausführungsreihenfolge von Operationen angeht). Mit einem solchen System wäre es auch denkbar, die Subsysteme mit geringem Aufwand auf mehrere Threads aufzuteilen. Dazu müsste nur das ECS entsprechend modifiziert werden, dass es von außerhalb des Subsystems nur read-only Zugriffe erlaubt und alle schreibenden Operationen über Events versendet werden. Insgesamt also sehr ähnlich zum Actor-Model.
+
+Ebenfalls eher unzufrieden bin ich mit der Renderer-API. Diese deckt zwar alle notwendigen Funktionen ab, ist aber an einer Stelle noch zu "low-level". Für das Zeichnen eines Objektes muss sowohl neben der Geometrie und der Textur, immer auch ein Shader-Objekt erzeugt und gebindet werden. Dies führte im Laufe des Projektes zu einigen doppelten Shadern und erneut unnötiger Komplexität im Gamecode.
+
+**Lessons learned:** Es sollten von Anfang an mindestens noch einige Renderer-Klassen bereitgestellt werden (evtl. auch als Instanzen über der Grafik-Context), welche das einfache Zeichnen von bestimmten häufigen Konstrukten erlauben. z.B. wie der Sprite_renderer unter primitives.hpp
+
+Zuletzt sind die GUI-Klassen aktuell noch sehr "hacky", sprich unstrukturiert und fehleranfällig/fehlerhaft. Das würde ich aber vor allem darauf zurückführen, dass dieser Code in den letzten 2 Tagen entstanden ist. Da unsere Anforderungen an die Menüs ohnehin sehr gering waren sind daraus aber auch keine nennenswerten Probleme entstanden.
+
+**Lessons learned:** Eine gute GUI-Library braucht mehr als zwei Tage ;-)
+
+Insgesamt haben sich die Probleme bei der Entwicklung glücklicherweise in Grenzen gehalten und konnten größtenteils relativ schnell beseitigt werden. Die während der Entwicklung erkannten architektonischen Schwächen lassen sich leider nicht ohne weiteres beheben. Sie waren allerdings auch kein unüberwindbares Problem bei der weiteren Entwicklung und die daraus gewonnenen Erkenntnisse werden sicherlich in spätere Projekte einfließen.
