@@ -1,4 +1,4 @@
-Phase 1: Execute: emmake cmake ../magnum_opus -DCMAKE_BUILD_TYPE=Release -DEMSCRIPTEN=1 && make
+Phase 1: Execute: emconfigure cmake ../magnum_opus -DCMAKE_BUILD_TYPE=Release -DEMSCRIPTEN=1 && emmake make
 
 Phase 2: ???
 
