@@ -26,13 +26,13 @@
 1.	download and install [TDM GCC Mingw64](http://tdm-gcc.tdragon.net/download)
 2.	add \TDM\bin to PATH
 3.	download and install [QtCreator](http://www.qt.io/download-open-source/) (_Qt Creator 3.* for Windows_)
-4.      download and install [CMake](http://www.cmake.org/download/)
+4.	download and install [CMake](http://www.cmake.org/download/)
 5.	download and install [Git](http://git-scm.com/downloads)
 6.	download [GLEW](http://glew.sourceforge.net/)(tarball)
 7.	download and unzip [SDL2](https://www.libsdl.org/)
-8.      download and unzip [SDL2_Mixer](https://www.libsdl.org/projects/SDL_mixer/)
-9.      download and install [MSYS](http://www.mingw.org/wiki/msys)
-10.      download and unzip [ZLIBx64](http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20(Win64%20hosted)/Binaries%20(64-bit))
+8.	download and unzip [SDL2_Mixer](https://www.libsdl.org/projects/SDL_mixer/)
+9.	download and install [MSYS](http://www.mingw.org/wiki/msys)
+10.	download and unzip [ZLIBx64](http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20(Win64%20hosted)/Binaries%20(64-bit))
 
 ## SDL
 11.	copy _\SDL*\x86_64-w64-mingw32\include_ to _\TDM\include_
